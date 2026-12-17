@@ -1,0 +1,38 @@
+{
+  "version": "2.2.5",
+  "description": "Lightweight Windows screenshot, screen pin, OCR, translation, and screen recording tool with a native AI Agent CLI",
+  "homepage": "https://github.com/dark-hxx/Mica",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/dark-hxx/Mica/releases/download/v2.2.5/Mica_2.2.5_portable_x64.zip",
+      "hash": "be928b680600b731557d291df2506d933b7730876eb69f9ce43de7a827d32534"
+    }
+  },
+  "env_add_path": ".",
+  "shortcuts": [
+    [
+      "Mica.exe",
+      "Mica"
+    ]
+  ],
+  "persist": [
+    "Mica.ini",
+    "translate.ini",
+    "ocr",
+    "translate-offline"
+  ],
+  "pre_install": [
+    "if (!(Test-Path \"$persist_dir\\Mica.ini\")) { [System.IO.File]::WriteAllText(\"$persist_dir\\Mica.ini\", \"[Mica]`r`nauto_update=0`r`nauto_install=0`r`n\", [System.Text.UTF8Encoding]::new($false)) }",
+    "if (!(Test-Path \"$persist_dir\\translate.ini\")) { [System.IO.File]::WriteAllText(\"$persist_dir\\translate.ini\", \"\", [System.Text.UTF8Encoding]::new($false)) }"
+  ],
+  "notes": "Run \"Mica.com status --json\" to test the CLI or \"Mica.com settings agent\" to install AI Agent skills.",
+  "checkver": "github",
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/dark-hxx/Mica/releases/download/v$version/Mica_$version_portable_x64.zip"
+      }
+    }
+  }
+}

@@ -1,12 +1,12 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "Lightweight Windows screenshot, screen pin, OCR, translation, and screen recording tool with a native AI Agent CLI",
   "homepage": "https://github.com/dark-hxx/Mica",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/dark-hxx/Mica/releases/download/v2.3.0/Mica_2.3.0_portable_x64.zip",
-      "hash": "4a538126b2f49928ec4d9d47e6d7b3d33db7de4338d0ec96602310a66fff72f6"
+      "url": "https://github.com/dark-hxx/Mica/releases/download/v2.3.1/Mica_2.3.1_portable_x64.zip",
+      "hash": "342569799b99a9b2665e23e611ac362e9c6fcee361aa022c3c71d8a39aad958c"
     }
   },
   "env_add_path": ".",
